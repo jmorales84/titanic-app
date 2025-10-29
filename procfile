@@ -1,0 +1,2 @@
+web: gunicorn titanic_api.titanic_api.wsgi --chdir backend_titanic/titanic_api
+
